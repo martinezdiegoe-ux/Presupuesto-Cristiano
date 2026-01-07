@@ -1,0 +1,10 @@
+{
+  "name": "Administración Financiera Cristiana",
+  "short_name": "Presupuesto",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2e7d32",
+  "description": "Herramienta de administración financiera basada en principios bíblicos.",
+  "author": "Asamblea Cristiana"
+}

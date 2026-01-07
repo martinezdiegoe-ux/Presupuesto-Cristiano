@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Administración Financiera Cristiana</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- PWA -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#2e7d32">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Administración Financiera</h1>
+        <h2>Modelo Bíblico de Presupuesto</h2>
+
+        <label>Ingreso mensual:</label>
+        <input type="number" id="ingreso" placeholder="Ej: 500000">
+
+        <label>Modelo de presupuesto:</label>
+        <select id="modelo">
+            <option value="equilibrado">Modelo Equilibrado</option>
+            <option value="ahorro">Modelo Enfoque Ahorro</option>
+            <option value="deudas">Modelo Salida de Deudas</option>
+            <option value="basico">Modelo Básico</option>
+        </select>
+
+        <button onclick="calcular()">Calcular presupuesto</button>
+
+        <table id="tabla">
+            <thead>
+                <tr>
+                    <th>Rubro</th>
+                    <th>Porcentaje</th>
+                    <th>Monto</th>
+                </tr>
+            </thead>
+            <tbody id="resultado"></tbody>
+        </table>
+
+        <p class="autor">Autor: Asamblea Cristiana</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
